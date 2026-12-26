@@ -1,0 +1,12 @@
+[project]
+name = "mcp-deep-drive-functionality"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "mcp[cli]>=2.4.1",
+    "pillow>=13.0.0",
+    "pyautogui>=0.9.54",
+    "requests>=2.34.2",
+]
